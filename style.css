@@ -1,0 +1,99 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #74b9ff, #a29bfe);
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+h1 {
+    color: #2d3436;
+    margin-bottom: 10px;
+}
+
+.search-box {
+    margin: 25px 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+input {
+    padding: 12px;
+    width: 65%;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    background: #0984e3;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0652a0;
+}
+
+#message {
+    margin: 15px;
+    color: #d63031;
+}
+
+.current-card, .day-card {
+    background: #f1f7ff;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 15px 0;
+}
+
+.current-card .icon {
+    font-size: 55px;
+}
+
+.temperature {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 10px;
+}
+
+.forecast {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.day-card .icon {
+    font-size: 35px;
+    margin: 10px;
+}
+
+@media (max-width: 500px) {
+    .search-box {
+        flex-direction: column;
+    }
+
+    input, button {
+        width: 100%;
+    }
+}
